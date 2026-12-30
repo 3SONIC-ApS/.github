@@ -1,18 +1,22 @@
-# 3SONIC ApS
+<p align="center">
+  <a href="https://www.3sonic.com"><img src="https://raw.githubusercontent.com/3SONIC-ApS/.github/main/profile/banner.png" alt="3SONIC: 3D ultrasound for cancer surgery" width="100%"></a>
+</p>
 
-3SONIC is a Copenhagen-based MedTech company developing advanced 3D ultrasound imaging systems for precision cancer surgery.
+<h3 align="center">Seeing the surgical margin while it still matters</h3>
 
-Our technology supports rapid intraoperative assessment of surgical margins using high-resolution 3D imaging and intelligent data processing — helping surgical teams improve outcomes and reduce repeat procedures.
+<p align="center">
+  <a href="https://www.3sonic.com">Website</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/company/3sonic/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:contact@3sonic.com">contact@3sonic.com</a>
+</p>
 
-## Technology Focus
-- 3D Ultrasound Imaging
-- Intraoperative Margin Assessment
-- AI-Assisted Clinical Imaging
-- Embedded Medical Systems
-- Surgical Workflow Integration
+---
 
-## Website
-https://www.3sonic.com
+**3SONIC ApS** is a MedTech company in Copenhagen. We are developing a 3D ultrasound scanner for removed tissue specimens, to help surgical teams assess margins during cancer surgery.
 
-## Contact
-support@3sonic.com
+| 3D ultrasound imaging | AI-assisted analysis | Surgical workflow |
+|:---:|:---:|:---:|
+| Scanning of the removed specimen in three dimensions | Software support for segmentation and measurement | Designed for use close to the operating theatre |
+
+> [!NOTE]
+> Our device is under development. It is not CE marked, not FDA approved and not for sale.
